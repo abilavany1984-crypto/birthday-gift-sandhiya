@@ -1,0 +1,21 @@
+1. Open your terminal in the project directory:
+   ```bash
+   cd "c:/Users/sabis/OneDrive/Desktop/birthday gift"
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Start the permanent database server:
+   ```bash
+   npm start
+
+   npx localtunnel --port 3000
+
+   ```
+
+4. Open your browser and navigate to:
+   ```
+   http://localhost:3000

@@ -1,0 +1,19 @@
+{
+  "loveCounter": 19,
+  "wishes": [
+    {
+      "id": "wish-1",
+      "name": "Abisheck",
+      "message": "Happy 19th Birthday Sandhiya! May your year be filled with endless smiles, warmth, and laughter. You mean the world to me!",
+      "emoji": "💖",
+      "date": "2026-08-09T00:00:00.000Z"
+    },
+    {
+      "id": "wish-2",
+      "name": "With All My Heart",
+      "message": "To the brightest star in my universe — Happy 19th Birthday Sandhiyalakshana! ✨",
+      "emoji": "🎂",
+      "date": "2026-08-09T00:05:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "birthday-gift-sandhiya",
+  "version": "1.0.0",
+  "description": "Happy 19th Birthday Sandhiyalakshana - Interactive Web App with Permanent Database",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["birthday", "gift", "database", "express", "sqlite"],
+  "author": "Abisheck",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}

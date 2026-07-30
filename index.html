@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Happy 19th Birthday Sandhiyalakshana!</title>
+
+    <!-- Premium Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Pacifico&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Background Canvas for Fireworks & Particle Text -->
+    <canvas id="fireworks-canvas"></canvas>
+    <!-- iOS Water Touch Liquid Ripple Overlay Canvas -->
+    <canvas id="water-touch-canvas"></canvas>
+
+    <!-- FLOATING BG DECORATIONS -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <!-- STAGE 1: INTRO / ENVELOPE OPENER -->
+    <div id="intro-stage" class="stage active">
+        <div class="intro-content">
+            <div class="envelope-wrapper">
+                <div class="envelope" id="envelope">
+                    <div class="flap"></div>
+                    <div class="pocket"></div>
+                    <div class="letter">
+                        <div class="letter-text">
+                            <h3>Hey Sandhiya...</h3>
+
+                            <p>I have created something special for your 19th birthday. Open it to unlock my heart.</p>
+                            <span class="heart-seal">❤️</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="intro-prompt">
+                <h1 class="sparkle-text">For Sandhiyalakshana</h1>
+                <p>Tap the envelope to open your birthday gift</p>
+                <button class="btn btn-primary pulse-btn" id="open-btn">Open Envelope</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- STAGE 2: MAIN CELEBRATION DASHBOARD -->
+    <div id="celebration-stage" class="stage">
+        <!-- Floating Music Controller -->
+        <button id="music-btn" class="floating-control" aria-label="Toggle Music">
+            <div class="music-icon-wrapper">
+                <span class="music-bar bar-1"></span>
+                <span class="music-bar bar-2"></span>
+                <span class="music-bar bar-3"></span>
+                <span class="music-bar bar-4"></span>
+            </div>
+        </button>
+
+        <!-- Main Dashboard Layout -->
+        <div class="container">
+            <!-- Header Section -->
+            <header class="header">
+                <div class="badge">Happy 19th Birthday!</div>
+                <h1 class="celebration-title">Sandhiyalakshana</h1>
+                <p class="celebration-subtitle">August 09, 2026 &bull; With all my love, Abisheck</p>
+            </header>
+
+            <!-- Memory Card Carousel Section -->
+            <section class="carousel-section">
+                <div class="carousel-container">
+                    <div class="carousel-track" id="carousel-track">
+                        <!-- Card 1 -->
+                        <div class="carousel-card active">
+                            <div class="card-inner">
+                                <div class="card-num">01</div>
+                                <h3 class="card-title">Where it all begins...</h3>
+                                <p class="card-text">Every single second spent with you feels like a dream. On your 19th
+                                    birthday, I want to remind you how much you mean to me, Sandhiya.</p>
+                                <span class="card-emoji">✨</span>
+                            </div>
+                        </div>
+                        <!-- Card 2 -->
+                        <div class="carousel-card">
+                            <div class="card-inner">
+                                <div class="card-num">02</div>
+                                <h3 class="card-title">My Favorite Smile</h3>
+                                <p class="card-text">Your smile is the most beautiful sight in the world. It brightens
+                                    my darkest days and makes everything beautiful.</p>
+                                <span class="card-emoji">💖</span>
+                            </div>
+                        </div>
+                        <!-- Card 3 -->
+                        <div class="carousel-card">
+                            <div class="card-inner">
+                                <div class="card-num">03</div>
+                                <h3 class="card-title">Happy 19th Birthday!</h3>
+                                <p class="card-text">You are turning 19 today, stepping into another beautiful year of
+                                    life. I promise to be by your side through every step of this journey.</p>
+                                <span class="card-emoji">🎂</span>
+                            </div>
+                        </div>
+                        <!-- Card 4 -->
+                        <div class="carousel-card">
+                            <div class="card-inner">
+                                <div class="card-num">04</div>
+                                <h3 class="card-title">My Heart is Yours</h3>
+                                <p class="card-text">No matter where life takes us, my heart will always beat for you.
+                                    You are my home, my peace, and my absolute favorite person.</p>
+                                <span class="card-emoji">🌹</span>
+                            </div>
+                        </div>
+                        <!-- Card 5 -->
+                        <div class="carousel-card">
+                            <div class="card-inner">
+                                <div class="card-num">05</div>
+                                <h3 class="card-title">Abisheck & Sandhiya</h3>
+                                <p class="card-text">This website is a tiny token of my infinite love for you. May your
+                                    birthday be as sweet and gorgeous as you are!</p>
+                                <span class="card-emoji">👩‍❤️‍👨</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Carousel Controls -->
+                    <div class="carousel-controls">
+                        <button class="carousel-btn prev-btn" id="prev-card" aria-label="Previous card">&larr;</button>
+                        <div class="carousel-dots" id="carousel-dots"></div>
+                        <button class="carousel-btn next-btn" id="next-card" aria-label="Next card">&rarr;</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Interactive Action Hint -->
+            <div class="action-section">
+                <p class="action-hint">Tap the cat mascot or anywhere on screen to launch fireworks!</p>
+            </div>
+        </div>
+
+        <!-- CARTOON CAT MASCOT CONTAINER -->
+        <div id="cat-mascot-container">
+            <div class="cat-speech-bubble" id="cat-bubble">Meow! Click me!</div>
+            <!-- Cute SVG Cartoon Cat -->
+            <svg class="cat-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" id="cat-svg">
+                <!-- Shadow -->
+                <ellipse cx="50" cy="92" rx="35" ry="6" fill="rgba(0,0,0,0.2)" class="cat-shadow" />
+
+                <!-- Tail -->
+                <path class="cat-tail" d="M 70 85 Q 85 85 80 60 Q 75 40 85 30" fill="none" stroke="#ff007f"
+                    stroke-width="6" stroke-linecap="round" />
+
+                <!-- Body -->
+                <g class="cat-body-group">
+                    <ellipse cx="50" cy="70" rx="28" ry="22" fill="#ff007f" />
+                    <ellipse cx="50" cy="70" rx="20" ry="15" fill="#ffb3c1" /> <!-- Belly -->
+                </g>
+
+                <!-- Paws -->
+                <g class="cat-paw-left">
+                    <ellipse cx="32" cy="88" rx="7" ry="5" fill="#e91e63" />
+                </g>
+                <g class="cat-paw-right">
+                    <ellipse cx="68" cy="88" rx="7" ry="5" fill="#e91e63" />
+                </g>
+
+                <!-- Left Ear -->
+                <g class="cat-ear-left">
+                    <polygon points="25,42 12,15 38,25" fill="#ff007f" />
+                    <polygon points="26,38 17,20 34,26" fill="#ffb3c1" />
+                </g>
+
+                <!-- Right Ear -->
+                <g class="cat-ear-right">
+                    <polygon points="75,42 88,15 62,25" fill="#ff007f" />
+                    <polygon points="74,38 83,20 66,26" fill="#ffb3c1" />
+                </g>
+
+                <!-- Head Group -->
+                <g class="cat-head-group">
+                    <!-- Head -->
+                    <ellipse cx="50" cy="45" rx="30" ry="24" fill="#ff007f" />
+
+                    <!-- Cheeks Blush -->
+                    <circle cx="28" cy="50" r="4" fill="#ff4d6d" opacity="0.8" />
+                    <circle cx="72" cy="50" r="4" fill="#ff4d6d" opacity="0.8" />
+
+                    <!-- Left Eye -->
+                    <g class="cat-eye-left">
+                        <circle cx="36" cy="42" r="5" fill="#333" />
+                        <circle cx="34" cy="40" r="1.5" fill="#fff" /> <!-- Reflection -->
+                    </g>
+                    <!-- Left Eye Wink (Initially Hidden) -->
+                    <path class="cat-eye-left-wink" d="M 31 42 Q 36 46 41 42" fill="none" stroke="#333" stroke-width="2.5"
+                        stroke-linecap="round" style="display: none;" />
+
+                    <!-- Right Eye -->
+                    <g class="cat-eye-right">
+                        <circle cx="64" cy="42" r="5" fill="#333" />
+                        <circle cx="62" cy="40" r="1.5" fill="#fff" /> <!-- Reflection -->
+                    </g>
+                    <!-- Right Eye Wink (Initially Hidden) -->
+                    <path class="cat-eye-right-wink" d="M 59 42 Q 64 46 69 42" fill="none" stroke="#333" stroke-width="2.5"
+                        stroke-linecap="round" style="display: none;" />
+
+                    <!-- Nose and Whiskers -->
+                    <polygon points="50,47 48,45 52,45" fill="#c9184a" />
+                    <path d="M 50 47 Q 48 51 46 50 M 50 47 Q 52 51 54 50" fill="none" stroke="#c9184a" stroke-width="1.5"
+                        stroke-linecap="round" />
+
+                    <!-- Whiskers Left -->
+                    <line x1="22" y1="48" x2="8" y2="47" stroke="#ffb3c1" stroke-width="1.5" class="whisker-left" />
+                    <line x1="22" y1="52" x2="6" y2="53" stroke="#ffb3c1" stroke-width="1.5" class="whisker-left" />
+
+                    <!-- Whiskers Right -->
+                    <line x1="78" y1="48" x2="92" y2="47" stroke="#ffb3c1" stroke-width="1.5" class="whisker-right" />
+                    <line x1="78" y1="52" x2="94" y2="53" stroke="#ffb3c1" stroke-width="1.5" class="whisker-right" />
+                </g>
+            </svg>
+        </div>
+    </div>
+
+    <!-- Application Javascript modules -->
+    <script src="fireworks.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
