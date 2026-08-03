@@ -589,6 +589,12 @@ body {
     border-color: var(--color-love-pink);
 }
 
+.fullscreen-control {
+    right: 74px;
+    font-size: 1.2rem;
+    color: #ffffff;
+}
+
 /* Equalizer Animating Bars */
 .music-icon-wrapper {
     display: flex;

@@ -14,6 +14,14 @@
         href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Pacifico&display=swap"
         rel="stylesheet">
 
+    <!-- PWA & Mobile Fullscreen Standalone App Meta Tags -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Sandhiya Birthday">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="theme-color" content="#000000">
+    <link rel="manifest" href="manifest.json">
+
     <!-- Stylesheet -->
     <link rel="stylesheet" href="style.css">
 </head>
@@ -307,6 +315,11 @@
                 <span class="music-bar bar-3"></span>
                 <span class="music-bar bar-4"></span>
             </div>
+        </button>
+
+        <!-- Floating Fullscreen Controller -->
+        <button id="fullscreen-btn" class="floating-control fullscreen-control" aria-label="Toggle Fullscreen">
+            <span class="fullscreen-icon">⛶</span>
         </button>
 
         <!-- Main Dashboard Layout -->

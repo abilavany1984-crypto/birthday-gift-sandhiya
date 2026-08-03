@@ -192,6 +192,38 @@ document.addEventListener('DOMContentLoaded', () => {
         toggleMusic();
     });
 
+    // ----------------------------------------------------------------------
+    // Fullscreen Mode Toggle (Hides search/address bar for full view)
+    // ----------------------------------------------------------------------
+    const fullscreenBtn = document.getElementById('fullscreen-btn');
+    
+    function toggleFullscreen() {
+        if (!document.fullscreenElement && !document.webkitFullscreenElement) {
+            const docEl = document.documentElement;
+            if (docEl.requestFullscreen) {
+                docEl.requestFullscreen();
+            } else if (docEl.webkitRequestFullscreen) {
+                docEl.webkitRequestFullscreen();
+            } else if (docEl.msRequestFullscreen) {
+                docEl.msRequestFullscreen();
+            }
+        } else {
+            if (document.exitFullscreen) {
+                document.exitFullscreen();
+            } else if (document.webkitExitFullscreen) {
+                document.webkitExitFullscreen();
+            }
+        }
+    }
+    
+    if (fullscreenBtn) {
+        fullscreenBtn.addEventListener('click', toggleFullscreen);
+        fullscreenBtn.addEventListener('touchstart', (e) => {
+            e.preventDefault();
+            toggleFullscreen();
+        });
+    }
+
     // Synthesize a cute kitten meow sound before speaking
     // Synthesize a soft, sweet baby bell chime before speaking
     function playBabyChimeSound() {
