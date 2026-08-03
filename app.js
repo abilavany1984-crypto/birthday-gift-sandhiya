@@ -193,36 +193,8 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // ----------------------------------------------------------------------
-    // Fullscreen Mode Toggle (Hides search/address bar for full view)
+    // Automatic Fullscreen Mode (Hides search/address bar automatically)
     // ----------------------------------------------------------------------
-    const fullscreenBtn = document.getElementById('fullscreen-btn');
-    
-    function toggleFullscreen() {
-        if (!document.fullscreenElement && !document.webkitFullscreenElement) {
-            const docEl = document.documentElement;
-            if (docEl.requestFullscreen) {
-                docEl.requestFullscreen();
-            } else if (docEl.webkitRequestFullscreen) {
-                docEl.webkitRequestFullscreen();
-            } else if (docEl.msRequestFullscreen) {
-                docEl.msRequestFullscreen();
-            }
-        } else {
-            if (document.exitFullscreen) {
-                document.exitFullscreen();
-            } else if (document.webkitExitFullscreen) {
-                document.webkitExitFullscreen();
-            }
-        }
-    }
-    
-    if (fullscreenBtn) {
-        fullscreenBtn.addEventListener('click', toggleFullscreen);
-        fullscreenBtn.addEventListener('touchstart', (e) => {
-            e.preventDefault();
-            toggleFullscreen();
-        });
-    }
 
     // Automatically trigger fullscreen mode on page load & on ANY tap/touch anywhere
     function autoEnableFullscreen() {
