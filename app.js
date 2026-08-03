@@ -224,6 +224,27 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
+    // Automatically trigger fullscreen mode on page load & on ANY tap/touch anywhere
+    function autoEnableFullscreen() {
+        if (!document.fullscreenElement && !document.webkitFullscreenElement) {
+            const docEl = document.documentElement;
+            if (docEl.requestFullscreen) {
+                docEl.requestFullscreen().catch(() => {});
+            } else if (docEl.webkitRequestFullscreen) {
+                docEl.webkitRequestFullscreen();
+            }
+        }
+        window.scrollTo(0, 1);
+    }
+
+    // Try auto-fullscreen immediately on load
+    setTimeout(autoEnableFullscreen, 200);
+
+    // Trigger auto-fullscreen on first tap anywhere on screen without asking
+    document.addEventListener('click', autoEnableFullscreen, { passive: true });
+    document.addEventListener('touchstart', autoEnableFullscreen, { passive: true });
+    document.addEventListener('pointerdown', autoEnableFullscreen, { passive: true });
+
     // Synthesize a cute kitten meow sound before speaking
     // Synthesize a soft, sweet baby bell chime before speaking
     function playBabyChimeSound() {
