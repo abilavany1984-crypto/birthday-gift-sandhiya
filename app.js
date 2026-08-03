@@ -852,5 +852,40 @@ document.addEventListener('DOMContentLoaded', () => {
     // Initialize DB features on page load
     loadWishesFromDB();
     loadLoveCounterDB();
+
+    // Auto-start celebration features (skip intro stage)
+    setTimeout(() => {
+        fireworks.resize();
+        catBubble.textContent = "Happy 19th Birthday!";
+        catBubble.style.opacity = '1';
+        startAutomaticFireworks();
+    }, 100);
+
+    // ----------------------------------------------------------------------
+    // 9. Cute Monkey Mascot - Cycling Kiss Messages
+    // ----------------------------------------------------------------------
+    const monkeyBubble = document.getElementById('monkey-bubble');
+    const monkeyMessages = [
+        "Muah! 💋",
+        "Kiss kiss Sandhiya! 😘",
+        "Happy Birthday! 🎂💕",
+        "Love you! 💖",
+        "Flying kiss! 💋✨",
+        "Mwah mwah! 🐒💗",
+        "You're the best! 🌟",
+        "19 kisses for you! 😘💋"
+    ];
+    let monkeyMsgIdx = 0;
+
+    setInterval(() => {
+        monkeyMsgIdx = (monkeyMsgIdx + 1) % monkeyMessages.length;
+        if (monkeyBubble) {
+            monkeyBubble.style.opacity = '0';
+            setTimeout(() => {
+                monkeyBubble.textContent = monkeyMessages[monkeyMsgIdx];
+                monkeyBubble.style.opacity = '1';
+            }, 300);
+        }
+    }, 4000);
 });
 

@@ -436,36 +436,36 @@ body {
     text-align: center;
     position: relative;
     z-index: 5;
-    padding: 12% 10% !important; /* Circular padding so text stays in wider middle of circle */
+    padding: 15% 14% !important; /* Larger circular padding so text stays well inside the circle */
     box-sizing: border-box;
 }
 
 .card-num {
-    font-size: 1.1rem;
+    font-size: 0.85rem;
     font-weight: 700;
     color: var(--color-love-pink);
     opacity: 0.95;
-    margin-bottom: 4px;
+    margin-bottom: 2px;
 }
 
 .card-title {
     font-family: 'Playfair Display', serif;
-    font-size: 1.35rem;
+    font-size: 1.05rem;
     font-weight: 700;
     color: #ffffff;
-    margin-bottom: 8px;
-    line-height: 1.25;
+    margin-bottom: 4px;
+    line-height: 1.2;
     text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9);
     text-align: center;
 }
 
 .card-text {
-    font-size: 0.92rem;
+    font-size: 0.75rem;
     color: rgba(255, 255, 255, 0.96);
-    line-height: 1.5;
+    line-height: 1.35;
     text-align: center;
-    margin: 6px 0;
-    padding: 0 5%;
+    margin: 3px 0;
+    padding: 0 2%;
     overflow: visible;
     word-break: normal;
     white-space: normal;
@@ -475,8 +475,8 @@ body {
 
 .card-emoji {
     align-self: center;
-    font-size: 1.8rem;
-    margin-top: 6px;
+    font-size: 1.3rem;
+    margin-top: 3px;
     animation: floatHeart 3s infinite alternate ease-in-out;
 }
 
@@ -628,7 +628,7 @@ body {
     z-index: 99;
     cursor: pointer;
     transform-origin: bottom center;
-    animation: catFunnyDance 1.6s infinite ease-in-out;
+    animation: catFunnyDance 4s infinite ease-in-out;
 }
 
 .cat-svg {
@@ -637,99 +637,99 @@ body {
     overflow: visible;
 }
 
-/* Funny Body Dance & Hip Sway Bounce */
+/* Gentle Body Sway */
 @keyframes catFunnyDance {
     0%   { transform: translateY(0) rotate(0deg) scale(1, 1); }
-    15%  { transform: translateY(-16px) rotate(-14deg) scale(1.08, 0.92); }
-    30%  { transform: translateY(3px) rotate(14deg) scale(0.92, 1.08); }
-    45%  { transform: translateY(-22px) rotate(-18deg) scale(1.12, 0.88); }
-    60%  { transform: translateY(0) rotate(18deg) scale(0.9, 1.12); }
-    75%  { transform: translateY(-14px) rotate(-8deg) scale(1.05, 0.95); }
-    90%  { transform: translateY(3px) rotate(8deg) scale(0.95, 1.05); }
+    15%  { transform: translateY(-6px) rotate(-5deg) scale(1.03, 0.97); }
+    30%  { transform: translateY(1px) rotate(5deg) scale(0.97, 1.03); }
+    45%  { transform: translateY(-8px) rotate(-6deg) scale(1.04, 0.96); }
+    60%  { transform: translateY(0) rotate(6deg) scale(0.97, 1.04); }
+    75%  { transform: translateY(-5px) rotate(-3deg) scale(1.02, 0.98); }
+    90%  { transform: translateY(1px) rotate(3deg) scale(0.98, 1.02); }
     100% { transform: translateY(0) rotate(0deg) scale(1, 1); }
 }
 
 /* Funny Head Bop */
 .cat-head-group {
     transform-origin: 50px 45px;
-    animation: headBop 0.8s infinite alternate cubic-bezier(0.4, 0, 0.2, 1);
+    animation: headBop 2.5s infinite alternate cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 @keyframes headBop {
-    0% { transform: rotate(-10deg) translateY(0); }
-    100% { transform: rotate(10deg) translateY(-5px); }
+    0% { transform: rotate(-4deg) translateY(0); }
+    100% { transform: rotate(4deg) translateY(-2px); }
 }
 
 /* Funny Ear Twitching */
 .cat-ear-left {
     transform-origin: 25px 42px;
-    animation: earLeftWiggle 0.6s infinite alternate ease-in-out;
+    animation: earLeftWiggle 1.8s infinite alternate ease-in-out;
 }
 
 .cat-ear-right {
     transform-origin: 75px 42px;
-    animation: earRightWiggle 0.6s infinite alternate ease-in-out 0.2s;
+    animation: earRightWiggle 1.8s infinite alternate ease-in-out 0.5s;
 }
 
 @keyframes earLeftWiggle {
     0% { transform: rotate(0deg); }
-    100% { transform: rotate(-25deg) translateY(-3px); }
+    100% { transform: rotate(-10deg) translateY(-1px); }
 }
 
 @keyframes earRightWiggle {
     0% { transform: rotate(0deg); }
-    100% { transform: rotate(25deg) translateY(-3px); }
+    100% { transform: rotate(10deg) translateY(-1px); }
 }
 
 /* Funny Tail Swish & Disco Whip */
 .cat-tail {
     transform-origin: 70px 85px;
-    animation: funnyTailDance 0.8s infinite ease-in-out;
+    animation: funnyTailDance 2.5s infinite ease-in-out;
 }
 
 @keyframes funnyTailDance {
     0% { transform: rotate(0deg) scaleY(1); }
-    25% { transform: rotate(38deg) scaleY(1.2); }
-    50% { transform: rotate(-30deg) scaleY(0.9); }
-    75% { transform: rotate(50deg) scaleY(1.3); }
+    25% { transform: rotate(15deg) scaleY(1.05); }
+    50% { transform: rotate(-12deg) scaleY(0.97); }
+    75% { transform: rotate(18deg) scaleY(1.08); }
     100% { transform: rotate(0deg) scaleY(1); }
 }
 
 /* Funny Paw Pumping Disco Arms */
 .cat-paw-left {
     transform-origin: 32px 88px;
-    animation: pawLeftPump 0.7s infinite alternate ease-in-out;
+    animation: pawLeftPump 2s infinite alternate ease-in-out;
 }
 
 .cat-paw-right {
     transform-origin: 68px 88px;
-    animation: pawRightPump 0.7s infinite alternate ease-in-out 0.35s;
+    animation: pawRightPump 2s infinite alternate ease-in-out 0.5s;
 }
 
 @keyframes pawLeftPump {
     0% { transform: translateY(0) scale(1); }
-    100% { transform: translateY(-14px) translateX(-5px) scale(1.25); }
+    100% { transform: translateY(-5px) translateX(-2px) scale(1.08); }
 }
 
 @keyframes pawRightPump {
     0% { transform: translateY(0) scale(1); }
-    100% { transform: translateY(-14px) translateX(5px) scale(1.25); }
+    100% { transform: translateY(-5px) translateX(2px) scale(1.08); }
 }
 
 /* Whisker Wiggle */
 .whisker-left {
     transform-origin: 22px 50px;
-    animation: whiskerWiggle 0.5s infinite alternate ease-in-out;
+    animation: whiskerWiggle 1.5s infinite alternate ease-in-out;
 }
 
 .whisker-right {
     transform-origin: 78px 50px;
-    animation: whiskerWiggle 0.5s infinite alternate ease-in-out 0.25s;
+    animation: whiskerWiggle 1.5s infinite alternate ease-in-out 0.4s;
 }
 
 @keyframes whiskerWiggle {
     0% { transform: rotate(0deg); }
-    100% { transform: rotate(-12deg); }
+    100% { transform: rotate(-5deg); }
 }
 
 /* Speech bubble for the Cat */
@@ -822,17 +822,17 @@ body {
     }
     
     .card-title {
-        font-size: 1.18rem;
+        font-size: 0.95rem;
     }
     
     .card-text {
-        font-size: 0.84rem;
-        line-height: 1.45;
-        margin: 4px 0;
+        font-size: 0.7rem;
+        line-height: 1.3;
+        margin: 2px 0;
     }
     
     .card-emoji {
-        font-size: 1.5rem;
+        font-size: 1.1rem;
     }
     
     #cat-mascot-container {
@@ -878,12 +878,9 @@ body {
     }
     
     .card-text {
-        font-size: 0.78rem;
-        line-height: 1.35;
+        font-size: 0.68rem;
+        line-height: 1.3;
         overflow: visible;
-    }
-}
-        overflow: hidden;
     }
 }
 
@@ -1178,4 +1175,610 @@ body {
     left: 150%;
 }
 
+/* ==========================================================================
+   CUTE MONKEY MASCOT - TOP LEFT (Hanging & Flying Kiss)
+   ========================================================================== */
+#monkey-mascot-container {
+    position: absolute;
+    top: 0;
+    left: 10px;
+    width: 110px;
+    height: 145px;
+    z-index: 98;
+    pointer-events: none;
+    transform-origin: top center;
+    animation: monkeySwing 3s infinite ease-in-out;
+}
 
+.monkey-svg {
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+    filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.4));
+}
+
+/* Gentle Swinging Animation (hanging from vine) */
+@keyframes monkeySwing {
+    0%   { transform: rotate(-8deg); }
+    50%  { transform: rotate(8deg); }
+    100% { transform: rotate(-8deg); }
+}
+
+/* Head cute tilt */
+.monkey-head-group {
+    transform-origin: 60px 68px;
+    animation: monkeyHeadTilt 2.5s infinite alternate ease-in-out;
+}
+
+@keyframes monkeyHeadTilt {
+    0%   { transform: rotate(-5deg) translateY(0); }
+    50%  { transform: rotate(3deg) translateY(-2px); }
+    100% { transform: rotate(-5deg) translateY(0); }
+}
+
+/* Left Arm - Blowing Kiss Wave */
+.monkey-arm-left {
+    transform-origin: 38px 88px;
+    animation: monkeyBlowKiss 3s infinite ease-in-out;
+}
+
+@keyframes monkeyBlowKiss {
+    0%   { transform: rotate(0deg); }
+    20%  { transform: rotate(-30deg) translateX(-5px); }
+    35%  { transform: rotate(-15deg) translateX(-2px); }
+    50%  { transform: rotate(-35deg) translateX(-6px); }
+    70%  { transform: rotate(-10deg); }
+    100% { transform: rotate(0deg); }
+}
+
+/* Right Arm - slight grip wiggle */
+.monkey-arm-right {
+    transform-origin: 82px 85px;
+    animation: monkeyGrip 2s infinite alternate ease-in-out;
+}
+
+@keyframes monkeyGrip {
+    0%   { transform: rotate(0deg); }
+    100% { transform: rotate(3deg); }
+}
+
+/* Tail gentle sway */
+.monkey-tail {
+    transform-origin: 38px 105px;
+    animation: monkeyTailSway 2.8s infinite ease-in-out;
+}
+
+@keyframes monkeyTailSway {
+    0%   { transform: rotate(0deg); }
+    50%  { transform: rotate(12deg); }
+    100% { transform: rotate(0deg); }
+}
+
+/* Legs dangling */
+.monkey-leg-left {
+    transform-origin: 45px 110px;
+    animation: monkeyLegDangle 2s infinite alternate ease-in-out;
+}
+
+.monkey-leg-right {
+    transform-origin: 75px 110px;
+    animation: monkeyLegDangle 2s infinite alternate-reverse ease-in-out;
+}
+
+@keyframes monkeyLegDangle {
+    0%   { transform: rotate(-5deg); }
+    100% { transform: rotate(5deg); }
+}
+
+/* Body subtle bounce */
+.monkey-body-group {
+    transform-origin: 60px 95px;
+    animation: monkeyBodyBounce 3s infinite ease-in-out;
+}
+
+@keyframes monkeyBodyBounce {
+    0%, 100% { transform: scaleY(1); }
+    50%      { transform: scaleY(1.03); }
+}
+
+/* Eye blink animation */
+.monkey-eye-left, .monkey-eye-right {
+    animation: monkeyBlink 4s infinite;
+}
+
+@keyframes monkeyBlink {
+    0%, 42%, 46%, 100% { transform: scaleY(1); }
+    44%                 { transform: scaleY(0.1); }
+}
+
+/* Blush pulse */
+.monkey-head-group circle[fill="#FF8FAB"] {
+    animation: blushPulse 2.5s infinite alternate ease-in-out;
+}
+
+@keyframes blushPulse {
+    0%   { opacity: 0.4; r: 3.5; }
+    100% { opacity: 0.7; r: 4.5; }
+}
+
+/* Smile wiggle */
+.monkey-smile {
+    animation: smileWiggle 3s infinite ease-in-out;
+}
+
+@keyframes smileWiggle {
+    0%, 100% { transform: scaleX(1); }
+    50%      { transform: scaleX(1.08); }
+}
+
+/* ---- FLYING KISS HEARTS ---- */
+.flying-kiss-hearts {
+    position: absolute;
+    top: 55px;
+    left: -5px;
+    width: 60px;
+    height: 60px;
+    pointer-events: none;
+}
+
+.kiss-heart {
+    position: absolute;
+    font-size: 1rem;
+    opacity: 0;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-out;
+    filter: drop-shadow(0 0 4px rgba(255, 77, 109, 0.6));
+}
+
+.kiss-heart-1 {
+    animation: flyKiss1 3.5s infinite ease-out 0s;
+}
+
+.kiss-heart-2 {
+    animation: flyKiss2 4s infinite ease-out 0.8s;
+}
+
+.kiss-heart-3 {
+    animation: flyKiss3 3.8s infinite ease-out 1.6s;
+}
+
+.kiss-heart-4 {
+    animation: flyKiss4 4.2s infinite ease-out 2.4s;
+}
+
+@keyframes flyKiss1 {
+    0%   { opacity: 0; transform: translate(0, 0) scale(0.4) rotate(0deg); }
+    10%  { opacity: 1; transform: translate(-5px, -5px) scale(0.8); }
+    50%  { opacity: 0.8; transform: translate(-30px, -35px) scale(1) rotate(-15deg); }
+    100% { opacity: 0; transform: translate(-55px, -65px) scale(0.5) rotate(-30deg); }
+}
+
+@keyframes flyKiss2 {
+    0%   { opacity: 0; transform: translate(0, 0) scale(0.3) rotate(0deg); }
+    10%  { opacity: 1; transform: translate(5px, -8px) scale(0.7); }
+    50%  { opacity: 0.7; transform: translate(-15px, -45px) scale(1.1) rotate(10deg); }
+    100% { opacity: 0; transform: translate(-40px, -80px) scale(0.4) rotate(20deg); }
+}
+
+@keyframes flyKiss3 {
+    0%   { opacity: 0; transform: translate(0, 0) scale(0.3); }
+    10%  { opacity: 0.9; transform: translate(-10px, -3px) scale(0.6); }
+    50%  { opacity: 0.6; transform: translate(-45px, -25px) scale(0.9) rotate(-20deg); }
+    100% { opacity: 0; transform: translate(-70px, -50px) scale(0.3) rotate(-40deg); }
+}
+
+@keyframes flyKiss4 {
+    0%   { opacity: 0; transform: translate(0, 0) scale(0.4); }
+    10%  { opacity: 1; transform: translate(0, -10px) scale(0.75); }
+    50%  { opacity: 0.7; transform: translate(-20px, -55px) scale(1.05) rotate(15deg); }
+    100% { opacity: 0; transform: translate(-35px, -90px) scale(0.35) rotate(25deg); }
+}
+
+/* Monkey Speech Bubble */
+.monkey-speech-bubble {
+    position: absolute;
+    top: 35px;
+    left: 105px;
+    background: linear-gradient(135deg, #8B5E3C 0%, #D2A679 100%);
+    color: white;
+    padding: 5px 12px;
+    border-radius: 12px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    white-space: nowrap;
+    box-shadow: 0 3px 12px rgba(139, 94, 60, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    pointer-events: none;
+    animation: monkeyBubblePop 4s infinite ease-in-out;
+    z-index: 99;
+}
+
+.monkey-speech-bubble::after {
+    content: '';
+    position: absolute;
+    left: -6px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 0;
+    height: 0;
+    border-top: 5px solid transparent;
+    border-bottom: 5px solid transparent;
+    border-right: 6px solid #8B5E3C;
+}
+
+@keyframes monkeyBubblePop {
+    0%, 75%  { opacity: 1; transform: scale(1) translateY(0); }
+    85%, 100% { opacity: 0.7; transform: scale(0.92) translateY(2px); }
+}
+
+/* Vine sway */
+.monkey-vine {
+    animation: vineSway 3s infinite ease-in-out;
+    transform-origin: 60px 0;
+}
+
+@keyframes vineSway {
+    0%, 100% { transform: rotate(0deg); }
+    50%      { transform: rotate(2deg); }
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+    #monkey-mascot-container {
+        width: 80px;
+        height: 110px;
+        left: 5px;
+    }
+
+    .monkey-speech-bubble {
+        left: 78px;
+        top: 28px;
+        font-size: 0.65rem;
+        padding: 4px 9px;
+    }
+
+    .kiss-heart {
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-height: 680px) {
+    #monkey-mascot-container {
+        width: 70px;
+        height: 95px;
+        left: 5px;
+    }
+
+    .monkey-speech-bubble {
+        left: 68px;
+        top: 22px;
+        font-size: 0.6rem;
+    }
+}
+
+/* ==========================================================================
+   CUTE PIGEON - FLYING IN TOP RIGHT AREA
+   ========================================================================== */
+#pigeon-mascot-container {
+    position: absolute;
+    top: 12%;
+    right: 8%;
+    width: 100px;
+    height: 85px;
+    z-index: 97;
+    pointer-events: none;
+    animation: pigeonFly 8s infinite ease-in-out;
+}
+
+.pigeon-svg {
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+    filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.3));
+}
+
+/* Pigeon flying path */
+@keyframes pigeonFly {
+    0%   { transform: translate(0, 0) rotate(-2deg); }
+    15%  { transform: translate(-25px, -15px) rotate(3deg); }
+    30%  { transform: translate(10px, -25px) rotate(-4deg); }
+    45%  { transform: translate(30px, -10px) rotate(2deg); }
+    60%  { transform: translate(15px, 10px) rotate(-3deg); }
+    75%  { transform: translate(-15px, 5px) rotate(4deg); }
+    100% { transform: translate(0, 0) rotate(-2deg); }
+}
+
+/* Wing flapping */
+.pigeon-wing-left {
+    transform-origin: 50px 50px;
+    animation: pigeonFlapLeft 0.4s infinite ease-in-out;
+}
+
+.pigeon-wing-right {
+    transform-origin: 70px 50px;
+    animation: pigeonFlapRight 0.4s infinite ease-in-out;
+}
+
+@keyframes pigeonFlapLeft {
+    0%   { transform: rotate(0deg) scaleY(1); }
+    50%  { transform: rotate(25deg) scaleY(0.7); }
+    100% { transform: rotate(0deg) scaleY(1); }
+}
+
+@keyframes pigeonFlapRight {
+    0%   { transform: rotate(0deg) scaleY(1); }
+    50%  { transform: rotate(-25deg) scaleY(0.7); }
+    100% { transform: rotate(0deg) scaleY(1); }
+}
+
+/* Head bob */
+.pigeon-head-group {
+    transform-origin: 42px 42px;
+    animation: pigeonHeadBob 1.2s infinite ease-in-out;
+}
+
+@keyframes pigeonHeadBob {
+    0%, 100% { transform: translate(0, 0) rotate(0deg); }
+    30%      { transform: translate(-2px, -2px) rotate(-5deg); }
+    70%      { transform: translate(2px, 1px) rotate(3deg); }
+}
+
+/* Tail feathers sway */
+.pigeon-tail {
+    transform-origin: 82px 62px;
+    animation: pigeonTailSway 2s infinite ease-in-out;
+}
+
+@keyframes pigeonTailSway {
+    0%, 100% { transform: rotate(0deg); }
+    50%      { transform: rotate(-5deg); }
+}
+
+/* Feet tucked animation */
+.pigeon-feet {
+    animation: pigeonFeetTuck 0.8s infinite ease-in-out;
+}
+
+@keyframes pigeonFeetTuck {
+    0%, 100% { transform: translateY(0); }
+    50%      { transform: translateY(-3px); }
+}
+
+/* Pigeon Speech Bubble */
+.pigeon-speech-bubble {
+    position: absolute;
+    bottom: 88px;
+    right: -10px;
+    background: linear-gradient(135deg, #6a7b99 0%, #9aa8c2 100%);
+    color: white;
+    padding: 6px 12px;
+    border-radius: 14px;
+    font-size: 0.68rem;
+    font-weight: 700;
+    white-space: nowrap;
+    box-shadow: 0 3px 12px rgba(106, 123, 153, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    pointer-events: none;
+    animation: pigeonBubble 5s infinite ease-in-out;
+    z-index: 99;
+}
+
+.pigeon-speech-bubble::after {
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    right: 30px;
+    width: 0;
+    height: 0;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid #6a7b99;
+}
+
+@keyframes pigeonBubble {
+    0%, 70%  { opacity: 1; transform: scale(1) translateY(0); }
+    80%      { opacity: 0.6; transform: scale(0.95) translateY(3px); }
+    90%      { opacity: 0.9; transform: scale(1) translateY(-1px); }
+    100%     { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+/* ==========================================================================
+   CUTE SAD RAT - BOTTOM LEFT
+   ========================================================================== */
+#rat-mascot-container {
+    position: absolute;
+    bottom: max(15px, env(safe-area-inset-bottom));
+    left: 10px;
+    width: 85px;
+    height: 95px;
+    z-index: 98;
+    pointer-events: none;
+    animation: ratTremble 1.5s infinite ease-in-out;
+}
+
+.rat-svg {
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+    filter: drop-shadow(0 3px 10px rgba(0, 0, 0, 0.35));
+}
+
+/* Sad trembling */
+@keyframes ratTremble {
+    0%   { transform: translate(0, 0); }
+    10%  { transform: translate(-1px, 0); }
+    20%  { transform: translate(1px, 0); }
+    30%  { transform: translate(-1px, 0.5px); }
+    40%  { transform: translate(0.5px, -0.5px); }
+    50%  { transform: translate(0, 0); }
+    100% { transform: translate(0, 0); }
+}
+
+/* Head sad tilt */
+.rat-head-group {
+    transform-origin: 45px 50px;
+    animation: ratSadHead 3s infinite ease-in-out;
+}
+
+@keyframes ratSadHead {
+    0%, 100% { transform: rotate(0deg) translateY(0); }
+    30%      { transform: rotate(-3deg) translateY(1px); }
+    70%      { transform: rotate(2deg) translateY(-1px); }
+}
+
+/* Sad body breathing */
+.rat-body-group {
+    transform-origin: 45px 78px;
+    animation: ratSadBreath 2.5s infinite ease-in-out;
+}
+
+@keyframes ratSadBreath {
+    0%, 100% { transform: scaleY(1) scaleX(1); }
+    50%      { transform: scaleY(1.04) scaleX(0.97); }
+}
+
+/* Tears flowing animation */
+.rat-tear-left {
+    animation: tearFlow 2s infinite ease-in-out;
+}
+
+.rat-tear-right {
+    animation: tearFlow 2s infinite ease-in-out 0.5s;
+}
+
+@keyframes tearFlow {
+    0%   { opacity: 0; transform: translateY(-5px); }
+    20%  { opacity: 0.9; transform: translateY(0); }
+    80%  { opacity: 0.7; transform: translateY(4px); }
+    100% { opacity: 0; transform: translateY(8px); }
+}
+
+/* Big sad eye wobble */
+.rat-eye-left, .rat-eye-right {
+    animation: ratSadEyes 3s infinite ease-in-out;
+}
+
+@keyframes ratSadEyes {
+    0%, 100% { transform: scaleY(1); }
+    15%      { transform: scaleY(0.15); }
+    20%      { transform: scaleY(1); }
+    50%      { transform: scaleY(1.05); }
+}
+
+/* Tail sad droop */
+.rat-tail {
+    transform-origin: 55px 95px;
+    animation: ratTailDroop 3s infinite ease-in-out;
+}
+
+@keyframes ratTailDroop {
+    0%, 100% { transform: rotate(0deg); }
+    50%      { transform: rotate(-8deg) translateY(2px); }
+}
+
+/* Paws fidgeting */
+.rat-paw-left {
+    transform-origin: 28px 95px;
+    animation: ratPawFidget 2s infinite alternate ease-in-out;
+}
+
+.rat-paw-right {
+    transform-origin: 62px 95px;
+    animation: ratPawFidget 2s infinite alternate-reverse ease-in-out;
+}
+
+@keyframes ratPawFidget {
+    0%   { transform: rotate(0deg); }
+    100% { transform: rotate(-5deg) translateX(-1px); }
+}
+
+/* Rat Speech Bubble */
+.rat-speech-bubble {
+    position: absolute;
+    top: -5px;
+    left: 80px;
+    background: linear-gradient(135deg, #8a8a9a 0%, #b8b8c8 100%);
+    color: white;
+    padding: 5px 11px;
+    border-radius: 12px;
+    font-size: 0.65rem;
+    font-weight: 700;
+    white-space: nowrap;
+    box-shadow: 0 3px 12px rgba(100, 100, 120, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    pointer-events: none;
+    animation: ratBubbleSad 3.5s infinite ease-in-out;
+    z-index: 99;
+}
+
+.rat-speech-bubble::after {
+    content: '';
+    position: absolute;
+    left: -6px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 0;
+    height: 0;
+    border-top: 5px solid transparent;
+    border-bottom: 5px solid transparent;
+    border-right: 6px solid #8a8a9a;
+}
+
+@keyframes ratBubbleSad {
+    0%, 60%  { opacity: 1; transform: scale(1) translateY(0); }
+    70%      { opacity: 0.5; transform: scale(0.94) translateY(2px); }
+    85%      { opacity: 0.8; transform: scale(0.97) translateY(1px); }
+    100%     { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+/* Mobile Responsive - Pigeon & Rat */
+@media (max-width: 480px) {
+    #pigeon-mascot-container {
+        width: 75px;
+        height: 65px;
+        top: 10%;
+        right: 5%;
+    }
+
+    .pigeon-speech-bubble {
+        font-size: 0.58rem;
+        padding: 4px 8px;
+        bottom: 68px;
+    }
+
+    #rat-mascot-container {
+        width: 65px;
+        height: 72px;
+        left: 5px;
+    }
+
+    .rat-speech-bubble {
+        font-size: 0.55rem;
+        padding: 4px 8px;
+        left: 62px;
+        top: -2px;
+    }
+}
+
+@media (max-height: 680px) {
+    #pigeon-mascot-container {
+        width: 65px;
+        height: 55px;
+        top: 8%;
+    }
+
+    .pigeon-speech-bubble {
+        font-size: 0.52rem;
+        bottom: 58px;
+    }
+
+    #rat-mascot-container {
+        width: 55px;
+        height: 62px;
+    }
+
+    .rat-speech-bubble {
+        font-size: 0.5rem;
+        left: 52px;
+    }
+}
